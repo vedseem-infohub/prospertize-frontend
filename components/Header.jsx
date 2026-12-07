@@ -145,15 +145,6 @@ export default function Header() {
           >
             About us
           </Link>
-          <a
-            href="https://checks.restavision.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setIsMenuOpen(false)}
-            className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
-          >
-            Restavision Checks
-          </a>
           <Link
             href="/operational-diagnostics"
             onClick={() => setIsMenuOpen(false)}
