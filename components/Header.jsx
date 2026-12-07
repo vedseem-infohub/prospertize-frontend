@@ -45,31 +45,44 @@ export default function Header() {
           className="hidden md:flex items-center gap-5 lg:gap-7 text-[13px] lg:text-[14px] font-semibold text-[#171717] whitespace-nowrap"
         >
           <Link
-            href="#services"
+            href="/"
             className="hover:text-[#bd4b25] transition-colors py-1"
           >
-            Our services
+            Home
           </Link>
           <Link
-            href="#consulting"
+            href="/who-we-help"
             className="hover:text-[#bd4b25] transition-colors py-1"
           >
-            Restaurant consulting
+            Who we help
           </Link>
           <Link
-            href="#about"
+            href="/about"
             className="hover:text-[#bd4b25] transition-colors py-1"
           >
             About us
           </Link>
           <Link
-            href="#cities"
+            href="/services"
             className="hover:text-[#bd4b25] transition-colors py-1"
           >
-            Cities we serve
+            Our services
           </Link>
           <Link
-            href="#insights"
+            href="/franchise-operating-systems"
+            className="hover:text-[#bd4b25] transition-colors py-1"
+          >
+            Franchise Systems
+          </Link>
+
+          <Link
+            href="/operational-diagnostics"
+            className="hover:text-[#bd4b25] transition-colors py-1"
+          >
+            Operational Diagnostics
+          </Link>
+          <Link
+            href="/insights"
             className="hover:text-[#bd4b25] transition-colors py-1"
           >
             Insights
@@ -98,21 +111,35 @@ export default function Header() {
           className="md:hidden absolute top-[70px] left-0 right-0 bg-white border-b border-[#dededb] px-6 py-4 flex flex-col gap-1 text-[15px] font-medium text-[#171717] shadow-lg animate-in slide-in-from-top-2 duration-150"
         >
           <Link
-            href="#services"
+            href="/"
+            onClick={() => setIsMenuOpen(false)}
+            className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
+          >
+            Home
+          </Link>
+          <Link
+            href="/who-we-help"
+            onClick={() => setIsMenuOpen(false)}
+            className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
+          >
+            Who we help
+          </Link>
+          <Link
+            href="/services"
             onClick={() => setIsMenuOpen(false)}
             className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
           >
             Our services
           </Link>
           <Link
-            href="#consulting"
+            href="/franchise-operating-systems"
             onClick={() => setIsMenuOpen(false)}
             className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
           >
-            Restaurant consulting
+            Franchise Systems
           </Link>
           <Link
-            href="#about"
+            href="/about"
             onClick={() => setIsMenuOpen(false)}
             className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
           >
@@ -128,14 +155,14 @@ export default function Header() {
             Restavision Checks
           </a>
           <Link
-            href="#cities"
+            href="/operational-diagnostics"
             onClick={() => setIsMenuOpen(false)}
             className="py-2.5 border-b border-gray-100 hover:text-[#bd4b25]"
           >
-            Cities we serve
+            Operational Diagnostics
           </Link>
           <Link
-            href="#insights"
+            href="/insights"
             onClick={() => setIsMenuOpen(false)}
             className="py-2.5 hover:text-[#bd4b25]"
           >

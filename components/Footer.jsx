@@ -3,19 +3,20 @@
 import Link from "next/link";
 
 const navigationLinks = [
-  { label: "Our services", href: "#services" },
-  { label: "Growth bottlenecks", href: "#problems" },
-  { label: "Engagement model", href: "#engagement-model" },
-  { label: "18-year trajectory", href: "#trajectory" },
-  { label: "Co-founders", href: "#about" },
+  { label: "Who we help", href: "/who-we-help" },
+  { label: "About us", href: "/about" },
+  { label: "Our services", href: "/services" },
+  { label: "Franchise Systems", href: "/franchise-operating-systems" },
+  { label: "Operational Diagnostics", href: "/operational-diagnostics" },
+  { label: "Insights", href: "/insights" },
 ];
 
 const advisoryFocus = [
-  { label: "Independent Restaurants", href: "#problems" },
-  { label: "Franchisee Feasibility", href: "#services" },
-  { label: "Franchisor Playbooks", href: "#engagement-model" },
-  { label: "Kitchen & SOP Systems", href: "#services" },
-  { label: "Audits & Multi-Unit MIS", href: "#services" },
+  { label: "Independent Restaurants", href: "/who-we-help#card-founders" },
+  { label: "Multi-Unit Operators", href: "/who-we-help#card-multi-unit" },
+  { label: "Scaling Franchisors", href: "/franchise-operating-systems#franchisors" },
+  { label: "Independent Franchisees", href: "/franchise-operating-systems#franchisees" },
+  { label: "Audits & Multi-Unit MIS", href: "/#services" },
 ];
 
 export default function Footer() {
