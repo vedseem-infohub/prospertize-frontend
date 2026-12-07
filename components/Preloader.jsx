@@ -164,6 +164,7 @@ export default function Preloader() {
               className={`pointer-events-none absolute inset-y-[-40%] w-2/3 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-1000 ease-in-out ${shimmer ? "left-[160%]" : "-left-[100%]"
                 }`}
             />
+            
           </div>
         </div>
 

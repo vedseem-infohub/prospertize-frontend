@@ -2,7 +2,7 @@ import "./globals.css";
 import Preloader from "../components/Preloader";
 
 export const metadata = {
-  title: "Restaurant, Café & Hospitality Consultants in India | Restavision",
+  title: "Prospertize",
   description:
     "Restaurant consultancy in India for launches, menu engineering, SOPs, food safety audits, franchising and brand reputation management. Talk to Restavision.",
   icons: {
