@@ -1,8 +1,12 @@
 import Header from "../components/Header";
 import Hero from "../components/Hero";
+import ProblemShowcase from "../components/ProblemShowcase";
+import ProblemSolving from "../components/ProblemSolving";
 import OurClients from "../components/OurClients";
 import Trajectory from "../components/Trajectory";
 import EightStages from "../components/EightStages";
+import CoFounders from "../components/CoFounders";
+import Footer from "../components/Footer";
 import WhatsAppFloating from "../components/WhatsAppFloating";
 
 export default function Home() {
@@ -13,15 +17,26 @@ export default function Home() {
         {/* Hero Section */}
         <Hero />
 
-        {/* Our Clients Section (just after Hero) */}
+        {/* Our Clients Section */}
         <OurClients />
+
+        {/* Problem Showcase Section */}
+        <ProblemShowcase />
+
+        {/* Problem Solving Section */}
+        <ProblemSolving />
+
+        {/* 05 Engagement Model (Eight stages, start to scale) */}
+        <EightStages />
+
+        {/* Co-Founders Section */}
+        <CoFounders />
 
         {/* 04 Trajectory Section (Eighteen years of experience) */}
         <Trajectory />
 
-        {/* 05 Engagement Model (Eight stages, start to scale) */}
-        <EightStages />
       </main>
+      <Footer />
       <WhatsAppFloating />
     </div>
   );
